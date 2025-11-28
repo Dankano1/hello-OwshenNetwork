@@ -1,0 +1,2 @@
+git apply continue-build.patch
+git add .
